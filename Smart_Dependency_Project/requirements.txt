@@ -1,0 +1,3 @@
+# The application uses Python's standard library only.
+# Tkinter is included with most standard Python installations.
+# Optional: matplotlib can be installed if you later extend the app with plotted charts.

@@ -1,0 +1,60 @@
+{
+    "tasks": [
+        {
+            "id": "A",
+            "name": "Requirement Analysis",
+            "description": "Gather project requirements"
+        },
+        {
+            "id": "B",
+            "name": "UI Design",
+            "description": "Prepare interface design"
+        },
+        {
+            "id": "C",
+            "name": "Backend Development",
+            "description": "Build application logic"
+        },
+        {
+            "id": "D",
+            "name": "Frontend Development",
+            "description": "Build user interface"
+        },
+        {
+            "id": "E",
+            "name": "Testing",
+            "description": "Test integrated application"
+        },
+        {
+            "id": "F",
+            "name": "Deployment",
+            "description": "Prepare final release"
+        }
+    ],
+    "dependencies": [
+        [
+            "A",
+            "B"
+        ],
+        [
+            "A",
+            "C"
+        ],
+        [
+            "B",
+            "D"
+        ],
+        [
+            "C",
+            "E"
+        ],
+        [
+            "D",
+            "E"
+        ],
+        [
+            "E",
+            "F"
+        ]
+    ]
+}
